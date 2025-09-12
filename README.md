@@ -1,3 +1,8 @@
+![Python](https://img.shields.io/badge/python-3.11-blue)
+![License](https://img.shields.io/badge/license-MIT-green)
+![Last Commit](https://img.shields.io/github/last-commit/dyepezds/insurance-claims-fraud?color=yellow)
+![Repo Stars](https://img.shields.io/github/stars/dyepezds/insurance-claims-fraud?style=social)
+
 # 🕵️ Insurance Claims Fraud Detection
 
 This project demonstrates an **end-to-end machine learning workflow** for detecting fraudulent insurance claims.
