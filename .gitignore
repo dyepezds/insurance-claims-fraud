@@ -1,29 +1,37 @@
-# Python
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Python cache & logs
 __pycache__/
 *.pyc
-.venv/
-.env
+*.pyo
+*.pyd
+*.log
 
-# Data & models (keep structure but ignore heavy files)
-data/**
-!data/.gitkeep
+# IDE configs
+.idea/
+.vscode/
+
+# Data files (don’t push raw or processed CSVs)
+data/raw/*
+data/processed/*
 !data/raw/.gitkeep
 !data/processed/.gitkeep
 
-models/**
+# Models (large binaries)
+models/*
 !models/.gitkeep
 
-# Notebooks
-.ipynb_checkpoints/
-
-# OS / IDE
-.DS_Store
-.idea/
-
-# Streamlit
-.streamlit/
-
-# Reports
-reports/**
+# Reports (keep figures, ignore big generated outputs)
+reports/*
 !reports/figures/
-!reports/figures/.gitkeep
+!reports/figures/*.png
+!reports/.gitkeep
+
+# Predictions
+predictions.csv
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
